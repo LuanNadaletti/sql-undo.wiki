@@ -1,4 +1,4 @@
-This page details the SQL query types that **SQLUndo** currently supports for conversion and reversal operations. At this time, SQLUndo only supports conversions for **Firebird**.
+This page details the SQL query types that **SQLUndo** currently supports for conversion and reversal operations.
 
 ## Supported Query Types
 
